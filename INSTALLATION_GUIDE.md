@@ -179,7 +179,7 @@ chmod 644 *.php
 
 1. Login as admin:
    - Email: admin@university.edu
-   - Password: admin123
+   - Password: admin12345
 
 2. Go to MySQL or phpMyAdmin
 

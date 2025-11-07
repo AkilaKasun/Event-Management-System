@@ -54,7 +54,7 @@ CREATE TABLE registrations (
 
 -- Insert default admin user (password: admin123)
 INSERT INTO users (name, email, password, student_id, contact_number, is_admin) 
-VALUES ('Admin User', 'admin@university.edu', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'ADMIN001', '1234567890', 1);
+VALUES ('Admin User', 'admin@university.edu', '$2a$12$oTbTF0e.FXV/C8cCTKit/uEPGezBGfLUN52GBixHtgWmBaYs8ZUyy', 'ADMIN001', '1234567890', 1);
 
 -- Insert sample events
 INSERT INTO events (title, description, event_date, event_time, venue, organizer, max_participants, category, created_by) VALUES
